@@ -6,8 +6,59 @@ body {
   width: 100%;
   margin: 0;
   color: #18212b;
-  font-family: Arial, Verdana, sans-serif;
+  font-family: "Open Sans", sans-serif;
   line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+h3 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+main p,
+aside p {
+  max-width: 65ch;
+}
+
+main ul,
+aside ul {
+  margin: 0 0 1.25rem;
+  padding-left: 1.5rem;
+}
+
+a {
+  color: #176b65;
+  text-underline-offset: 0.2em;
+}
+
+a:hover,
+a:focus-visible {
+  color: #124d49;
 }
 
 header {
@@ -45,6 +96,12 @@ nav a {
 nav a:hover,
 nav a.active {
   background-color: #124d49;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: #ffffff;
+  text-decoration: underline;
 }
 
 .page-layout {
@@ -109,6 +166,11 @@ footer p {
 footer a {
   margin: 0 0.5rem;
   color: #ffffff;
+}
+
+footer a:hover,
+footer a:focus-visible {
+  color: #c9eeea;
 }
 
 @media (max-width: 600px) {
