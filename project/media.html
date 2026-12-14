@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media | Student Club</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Student Club</h1>
+    <p>Learn, create, and connect.</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="media.html" class="active" aria-current="page">Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="page-layout">
+    <main>
+      <h2>Club Media</h2>
+      <p>Watch a short sample video and try the club audio player. Both players use the browser's built-in controls.</p>
+
+      <!-- Video Section -->
+      <section class="media-section" aria-labelledby="video-heading">
+        <h3 id="video-heading">Club Promo Video</h3>
+        <p>This short, CC0 sample clip shows flowers moving in the breeze. It demonstrates how visitors can play and pause a video on our site.</p>
+        <img class="media-feature-image" src="media/media-studio.svg" alt="Illustration of a camera and microphone used to create club media">
+        <!-- controls lets visitors play, pause, seek, and change volume; the poster appears before playback. -->
+        <video class="media-video" controls width="560" height="315" poster="media/video-poster.svg" preload="metadata">
+          <source src="media/club-promo.mp4" type="video/mp4">
+          <source src="media/club-promo.webm" type="video/webm">
+          <p>Your browser cannot play this video. <a href="media/club-promo.mp4">Download the MP4 video</a>.</p>
+        </video>
+        <p class="media-caption">The poster stays visible until you press play.</p>
+      </section>
+
+      <!-- Audio Section -->
+      <section class="media-section" aria-labelledby="audio-heading">
+        <h3 id="audio-heading">Audio Sample</h3>
+        <p>This short, CC0 sound sample demonstrates the audio controls. Press play to hear it, or use the progress bar to replay a section.</p>
+        <div class="audio-player">
+          <!-- The source gives the browser the local MP3; fallback text keeps a download option available. -->
+          <audio controls preload="metadata">
+            <source src="media/club-audio.mp3" type="audio/mpeg">
+            <p>Your browser cannot play this audio. <a href="media/club-audio.mp3">Download the MP3 audio</a>.</p>
+          </audio>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Student Club</p>
+    <p>
+      Follow us:
+      <a href="https://www.facebook.com/">Facebook</a>
+      <a href="https://www.instagram.com/">Instagram</a>
+      <a href="https://www.youtube.com/">YouTube</a>
+    </p>
+  </footer>
+</body>
+</html>

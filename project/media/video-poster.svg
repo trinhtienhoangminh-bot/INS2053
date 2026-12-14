@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 315" role="img" aria-labelledby="title">
+  <title id="title">Flowers and leaves in the Student Club garden</title>
+  <rect width="560" height="315" fill="#dcefe5"/>
+  <path d="M0 224C104 190 185 233 281 204s177-25 279 4v107H0Z" fill="#7cae83"/>
+  <path d="M0 264c108-32 202 7 299-16s172-18 261 3v64H0Z" fill="#416f59"/>
+  <path d="M104 271c30-58 35-100 28-157m11 111c-37-23-54-43-67-71m64 41c29-31 45-59 52-94m157 171c-5-61 8-107 40-154m-27 108c-35-24-54-44-65-70m76 44c26-20 45-44 59-75" fill="none" stroke="#315c49" stroke-linecap="round" stroke-width="8"/>
+  <g fill="#f2a65a">
+    <path d="M135 105c-20-32-3-54 15-37 18-17 35 5 15 37 25-2 34 22 3 31 12 23-8 39-22 13-14 26-34 10-22-13-31-9-22-33 11-31Z"/>
+    <path d="M327 132c-17-28-2-47 13-32 15-15 30 4 13 32 22-2 29 19 2 27 10 20-7 33-19 11-12 22-29 9-19-11-27-8-19-28 10-27Z"/>
+    <path d="M422 81c-15-25-2-42 12-29 13-13 27 4 12 29 20-2 26 17 2 24 9 18-7 30-17 10-11 20-26 8-17-10-24-7-17-25 8-24Z"/>
+  </g>
+  <g fill="#f5d477">
+    <circle cx="150" cy="120" r="10"/>
+    <circle cx="340" cy="147" r="9"/>
+    <circle cx="432" cy="94" r="8"/>
+  </g>
+  <path d="M279 0v315" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+</svg>

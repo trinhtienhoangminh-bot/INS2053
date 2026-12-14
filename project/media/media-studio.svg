@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 315" role="img" aria-labelledby="title">
+  <title id="title">Camera and microphone for creating Student Club media</title>
+  <rect width="560" height="315" fill="#edf3ed"/>
+  <circle cx="93" cy="70" r="34" fill="#e3a057" opacity=".8"/>
+  <circle cx="476" cy="245" r="50" fill="#77a98a" opacity=".45"/>
+  <path d="M0 248c103-32 174 8 268-14s195-28 292 1v80H0Z" fill="#d3e2d5"/>
+  <rect x="99" y="104" width="228" height="142" rx="12" fill="#24343b"/>
+  <rect x="122" y="83" width="92" height="24" rx="6" fill="#425c60"/>
+  <circle cx="231" cy="174" r="59" fill="#78908a"/>
+  <circle cx="231" cy="174" r="43" fill="#21313a"/>
+  <circle cx="231" cy="174" r="26" fill="#5b9c9b"/>
+  <circle cx="220" cy="162" r="10" fill="#e5f1e7" opacity=".9"/>
+  <path d="M325 142h19l22-21v106l-22-21h-19Z" fill="#e3a057"/>
+  <path d="M385 150c20 13 20 48 0 62m19-82c34 26 34 77 0 103m20-123c48 38 48 105 0 143" fill="none" stroke="#176b65" stroke-linecap="round" stroke-width="7"/>
+  <rect x="435" y="83" width="47" height="75" rx="23" fill="#435b76"/>
+  <path d="M423 123v17a35 35 0 0 0 70 0v-17m-35 52v31m-23 0h46" fill="none" stroke="#18212b" stroke-linecap="round" stroke-width="7"/>
+</svg>
